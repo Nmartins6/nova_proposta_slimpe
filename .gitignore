@@ -1,0 +1,14 @@
+# Ferramentas de desenvolvimento
+.agents/
+.playwright/
+
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
